@@ -1,0 +1,16 @@
+{
+  "STRAPI_BASE_URL": "https://backend-scorecard.onrender.com/api",
+  "STRAPI_API_TOKEN": "f4eb9c6341cd44b7c76a361037d5abac1ca6ec2377af4a85ee4e1cb8d9818677a53486972edab7a1619ce634be4cf097abcb453627db877c2a0c7a310b9cd5c90398dc20b12fde49e5c0f24e9f29876312bbb38c24a5e51d1e94e3080e4df83a7265743b6a2995cbe7dffabb9083bab51cb5cff5ecf41e9510392e8ab972c48d",
+  "VERIFY_SSL": false,
+  "SMTP_SERVER": "smtp-mail.outlook.com",
+  "SMTP_PORT": 587,
+  "SMTP_USER": "svchda@outlook.com",
+  "SMTP_PASSWORD": "your_password_here",
+  "EMAIL_RECIPIENT": "clayton.wingfield@loves.com",
+  "FOLDERS_TO_WATCH": {
+    "C:\\Users\\svchd\\OneDrive - Loves\\Attachments\\Calabrio\\WFM": "wfm_sync",
+    "C:\\Users\\svchd\\OneDrive - Loves\\Attachments\\Calabrio\\QA": "quality_sync",
+    "C:\\Users\\svchd\\OneDrive - Loves\\Attachments\\People_CC": "people_cc_sync",
+    "C:\\Users\\svchd\\OneDrive - Loves\\Attachments\\Webex": "webex_sync"
+  }
+}
