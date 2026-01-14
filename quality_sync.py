@@ -13,7 +13,7 @@ from email.message import EmailMessage
 # ==============================================================================
 # --- Strapi API Configuration ---
 STRAPI_URL = "https://backend-scorecard.onrender.com/api"
-STRAPI_API_TOKEN = "f4eb9c6341cd44b7c76a361037d5abac1ca6ec2377af4a85ee4e1cb8d9818677a53486972edab7a1619ce634be4cf097abcb453627db877c2a0c7a310b9cd5c90398dc20b12fde49e5c0f24e9f29876312bbb38c24a5e51d1e94e3080e4df83a7265743b6a2995cbe7dffabb9083bab51cb5cff5ecf41e9510392e8ab972c48d"
+STRAPI_API_TOKEN = "98e3bbe926434afe10e7c70aec2d30de5a58ba208e0192ac1490dd9c9d38f9f0af20b57c9a9f0143d01bb307d56ace9471383fbfdc16e3c8a7c3b724437fc3cb678fc0458667659c73b4ad7b7d8f4502a34132f9b5fdbfd5428ff47c886e620b4779d5c9fde7fb24fd6f6c084aefa9d836df75a84c87dcd99d6ec55218519e81"
 IMPORT_FOLDER = r"C:\Users\svchd\OneDrive - Loves\Attachments\Calabrio\QA" # Folder for Quality PDFs
 
 # --- NEW: SSL Verification Bypass ---
